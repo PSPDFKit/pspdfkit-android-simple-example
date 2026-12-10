@@ -50,7 +50,7 @@ android {
 dependencies {
 
     // Nutrient is published to Maven Central, so no custom repository setup is required.
-    implementation("io.nutrient:nutrient-android-sdk:12.1.0")
+    implementation("io.nutrient:nutrient-android-sdk:12.2.0")
 
 
     // RxJava for the examples that still use it. The SDK doesn't depend on RxJava, so every
